@@ -1,3 +1,5 @@
+[![Ferry](https://ferry.buzo.ng/badge/go/prevailexcel/laravel-go-paystack)](https://ferry.buzo.ng/packages/go/prevailexcel/laravel-go-paystack)
+
 # Laravel Go Paystack
 
 A Laravel Go package for working with [Paystack](https://paystack.com) seamlessly. It is a port of [unicodeveloper/laravel-paystack](https://github.com/unicodeveloper/laravel-paystack) to [Laravel Go](https://laravel.com/go), with the same features and method names, written the Go way.
